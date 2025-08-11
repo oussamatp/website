@@ -1,0 +1,58 @@
+strong{
+    color: brown;
+}
+mark{
+   display: block;
+   margin: auto;
+    text-align: center;
+    background-color: rgb(240, 254, 255);
+}
+ h3{
+    color: #3614cc;
+    text-align: center;
+    margin: 0 auto;
+    display: block;
+ }
+ button{
+    background-color: hsl(130, 98%, 55%);
+ }
+ ol{
+    list-style-position: inside;
+    text-align: center;
+    margin: 0 auto;
+    padding-left: 0;
+ }
+ h2{
+    text-align: center;
+    
+ }
+ div{
+    text-align: center;
+ }
+ body{
+   background-color: beige;
+ }
+ img{
+    width: 70px;
+    height: 70px;
+    display: block;
+    margin: 0 auto;
+    border-radius: 50%;
+ }
+ a{
+   color: blueviolet;
+ }
+h4{
+   text-align: center;
+}
+marquee{
+   color: black;
+}
+ audio{
+   text-align: center;
+   display: block;
+   margin: auto;
+ }
+ p{
+   text-align: center;
+ }

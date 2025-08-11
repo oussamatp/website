@@ -1,0 +1,45 @@
+button{
+    background-color: #c8ff7f;
+    color: brown;
+}
+p{
+    text-align: center;
+    list-style: decimal;
+    font-style: inherit;
+}
+button{
+    text-align: center;
+}
+h1{
+    text-align: center;
+}
+a{
+    text-align: center;
+}
+ul{
+    list-style-position: inside;
+    text-align: center;
+    padding-left: 0;
+    margin: 0 auto;
+}
+div{
+    text-align: center;
+}
+div{
+    text-align: center;
+}
+body{
+    background-color: rgb(250, 252, 252);
+}
+h1{
+    display: block;
+    margin: 0 auto;
+    color: crimson;
+}
+a{
+    display: block;
+    margin: auto;
+}
+details{
+    text-align: center;
+ }

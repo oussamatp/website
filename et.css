@@ -1,0 +1,18 @@
+body{
+    background-color: rgb(242, 248, 248);
+}
+p{
+    text-align: center;
+}
+h2{
+    text-align: center;
+}
+a{
+    text-align: center;
+    display: block;
+    margin: auto;
+}
+blockquote{
+    text-align: center;
+    color: deeppink;
+}

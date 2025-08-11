@@ -1,0 +1,18 @@
+h4{
+    color: blue;
+    text-align: center;
+}
+form{
+    text-align: center;
+}
+body{
+    background-color: rgb(241, 241, 240);
+}
+a{
+    text-align: center;
+    display: block;
+    margin: auto;
+}
+button :hover{
+    background-color: brown;
+}
